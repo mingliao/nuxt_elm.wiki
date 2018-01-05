@@ -41,3 +41,5 @@
 ### 备注
 - sass引入
   sass等css预编译参考[How to use pre-processors?](https://nuxtjs.org/faq/pre-processors#how-to-use-pre-processors-)
+- assert
+  静态资源目录放置参考[assets](https://nuxtjs.org/guide/assets)
