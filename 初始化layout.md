@@ -1,7 +1,7 @@
 ## 开发流程
 参考[layout](https://nuxtjs.org/guide/views#default-layout)，创建模板，如文档中所示，必须要有```<nuxt/>```元素包含，
 参考源代码示例[vue2-elm/src/App.vue](https://github.com/bailicangdu/vue2-elm/blob/master/src/App.vue)
-创建**default.vue**
+创建**layouts/default.vue**
 ```
 <template>
   <div>
