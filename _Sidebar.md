@@ -2,4 +2,4 @@
   - [项目简介](https://github.com/mingliao/nuxt_elm/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
 - 项目开发
   - [安装nuxt](https://github.com/mingliao/nuxt_elm/wiki/%E5%AE%89%E8%A3%85nuxt)
-  - [初始化layout]()
+  - [初始化layout](https://github.com/mingliao/nuxt_elm/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96layout)
