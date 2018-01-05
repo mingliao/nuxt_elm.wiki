@@ -1,17 +1,5 @@
-## Getting Started
-
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-
-作者：EyreFree
-链接：https://juejin.im/post/5a3216c8f265da43333e6b54
-来源：掘金
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+- 项目介绍
+  - [项目简介](https://github.com/mingliao/nuxt_elm/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
+- 项目开发
+  - [安装nuxt](https://github.com/mingliao/nuxt_elm/wiki/%E5%AE%89%E8%A3%85nuxt)
+  - [初始化layout]()
