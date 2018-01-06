@@ -23,7 +23,9 @@
 <script>
   import svgIcon from '~/components/common/svg'
   export default {
-    components: svgIcon
+    components: {
+      svgIcon
+    }
   }
 </script>
 
@@ -43,3 +45,5 @@
   sass等css预编译参考[How to use pre-processors?](https://nuxtjs.org/faq/pre-processors#how-to-use-pre-processors-)
 - assert
   静态资源目录放置参考[assets](https://nuxtjs.org/guide/assets)
+- svg引入
+  这里svg作为一个组件引入，layout也是一个vue文件。
