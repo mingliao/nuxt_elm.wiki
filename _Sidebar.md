@@ -1,5 +1,8 @@
 - 项目介绍
   - [项目简介](https://github.com/mingliao/nuxt_elm/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
-- 项目开发
+- 项目配置
   - [安装相关依赖](https://github.com/mingliao/nuxt_elm/wiki/%E5%AE%89%E8%A3%85%E7%9B%B8%E5%85%B3%E4%BE%9D%E8%B5%96)
   - [初始化layout](https://github.com/mingliao/nuxt_elm/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96layout)
+- 项目开发
+  - 首页
+    - 路由配置
