@@ -77,6 +77,71 @@
 
 
 ## 触底滚动加载数据
+触底加载数据作为一个[指令](https://cn.vuejs.org/v2/guide/custom-directive.html)来处理在mixin.js里面
+```
+export const loadMore = {
+  directives: {
+    'load-more': {
+      bind: (el, binding) => {
+        let windowHeight = window.screen.height
+        let height
+        let setTop
+        let paddingBottom
+        let marginBottom
+        let requestFram
+        let oldScrollTop
+        let scrollEl
+        let heightEl
+        let scrollType = el.attributes.type && el.attributes.type.value
+        let scrollReduce = 2
+        if (scrollType === 2) {
+          scrollEl = el
+          heightEl = el.children[0]
+        } else {
+          scrollEl = document.body
+          heightEl = el
+        }
+
+        el.addEventListener('touchstart', () => {
+          height = heightEl.clientHeight
+          setTop = el.offsetTop
+          paddingBottom = getStyle(el, 'paddingBottom')
+          marginBottom = getStyle(el, 'marginBottom')
+        }, false)
+
+        el.addEventListener('touchmove', () => {
+          loadMore()
+        }, false)
+
+        el.addEventListener('touchend', () => {
+          oldScrollTop = scrollEl.scrollTop
+          moveEnd()
+        }, false)
+
+        const moveEnd = () => {
+          requestFram = requestAnimationFrame(() => {
+            if (scrollEl.scrollTop !== oldScrollTop) {
+              oldScrollTop = scrollEl.scrollTop
+              moveEnd()
+            } else {
+              cancelAnimationFrame(requestFram)
+              height = heightEl.clientHeight
+              loadMore()
+            }
+          })
+        }
+
+        const loadMore = () => {
+          if (scrollEl.scrollTop + windowHeight >= height + setTop + paddingBottom + marginBottom - scrollReduce) {
+            binding.value()
+          }
+        }
+      }
+    }
+  }
+}
+
+```
 
 ## Number
 ```<span v-if="Number(item.distance)">``` 这里```Number()``` 可以参考[MDN](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Number) Number是一个全局对象，类似java的基本类型的包装类。
@@ -86,3 +151,4 @@ Boolean有助于条件判断。
 
 ## 待办事项
 - [X] 入场动画
+- [ ] 触底加载数据
