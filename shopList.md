@@ -13,7 +13,32 @@
 ```
 
 *transition*参考[进入/离开 & 列表过渡](https://cn.vuejs.org/v2/guide/transitions.html)
-demo 都在[codepen](https://codepen.io/collection/nqRWeG/)
+
+
+在文档中介绍了
+> 当插入或删除包含在 transition 组件中的元素时，Vue 将会做以下处理
+
+说明，*transition*是对dom，创建或者删除的时候进行样式操作的。
+
+例如
+```
+<transition name="fade">
+    <p v-if="show">hello</p>
+  </transition>
+```
+在文档中有介绍
+[过渡的类名](https://cn.vuejs.org/v2/guide/transitions.html#过渡的类名)
+这里比如: 
+> v-enter：定义进入过渡的开始状态。在元素被插入时生效，在下一个帧移除。
+
+这是说在dom插入的时候应用样式，如果本来没有dom元素，如上面```show=false``` 元素不显示， 把show=true，就会应用样式了。这个时候应用的是*v-enter*样式了。
+
+
+
+自己根据文档写的demo(其实是抄的) 戳这里[codepen](https://codepen.io/collection/nqRWeG/)
+可以f12 看下样式变化。
+
+shoplist的
 动画封装在*loading*组件中：
 
 
