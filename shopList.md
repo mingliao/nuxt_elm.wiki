@@ -25,14 +25,30 @@
 <transition name="fade">
     <p v-if="show">hello</p>
   </transition>
+<style>
+.fade-enter-active, .fade-leave-active {
+  transition: opacity .5s;
+}
+.fade-enter, .fade-leave-to /* .fade-leave-active below version 2.1.8 */ {
+  opacity: 0;
+}
+</style>
 ```
 在文档中有介绍
 [过渡的类名](https://cn.vuejs.org/v2/guide/transitions.html#过渡的类名)
 这里比如: 
 > v-enter：定义进入过渡的开始状态。在元素被插入时生效，在下一个帧移除。
 
-这是说在dom插入的时候应用样式，如果本来没有dom元素，如上面```show=false``` 元素不显示， 把show=true，就会应用样式了。这个时候应用的是*v-enter*样式了。
-
+这是说在dom插入的时候应用样式，如果本来没有dom元素，如上面```show=false``` 元素不显示， 把show=true，就会应用样式了。这个时候应用的是从*v-enter*--》*v-enter-to*的样式了。
+![](https://cn.vuejs.org/images/transition.png)
+这里设置的是
+```
+.fade-enter/* .fade-leave-active below version 2.1.8 */ {
+  opacity: 0;
+}
+```
+所以从```.fade-enter```-->```.fade-enter-to```
+```opacity:0```---->```opacity:1```
 
 
 自己根据文档写的demo(其实是抄的) 戳这里[codepen](https://codepen.io/collection/nqRWeG/)
