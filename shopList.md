@@ -13,6 +13,7 @@
 ```
 
 *transition*参考[进入/离开 & 列表过渡](https://cn.vuejs.org/v2/guide/transitions.html)
+demo 都在[codepen](https://codepen.io/collection/nqRWeG/)
 动画封装在*loading*组件中：
 
 
