@@ -184,6 +184,13 @@ export const loadMore = {
 }
 
 ```
+在shopList中，代码使用*mixins*配置项，所以，这个组件就作为配置项（局部指令）融合如shopplist中了。注意，这里*mixins.js*是可以不是一个vue文件，可以只是一个模块化文件。
+在shoplist 就可以使用*v-xxx*来使用指令了。
+```
+<ul v-load-more="loaderMore" v-if="shopListArr.length" type="1">
+....
+</ul>
+```
 
 ## Number
 ```<span v-if="Number(item.distance)">``` 这里```Number()``` 可以参考[MDN](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Number) Number是一个全局对象，类似java的基本类型的包装类。
