@@ -119,6 +119,10 @@ shoplist的
 
 
 ## 触底滚动加载数据
+
+这里使用到[指令](https://cn.vuejs.org/v2/guide/custom-directive.html):
+> 有的情况下，你仍然需要对普通 DOM 元素进行底层操作，这时候就会用到自定义指令。
+
 触底加载数据作为一个[指令](https://cn.vuejs.org/v2/guide/custom-directive.html)来处理在mixin.js里面
 ```
 export const loadMore = {
