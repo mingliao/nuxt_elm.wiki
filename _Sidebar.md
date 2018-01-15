@@ -6,10 +6,10 @@
   - [配置项](https://github.com/mingliao/nuxt_elm/wiki/%E9%85%8D%E7%BD%AE%E9%A1%B9)
 - 项目开发
   - 页面
-    - [首页](https://github.com/mingliao/nuxt_elm/wiki/%E9%A6%96%E9%A1%B5)
-    - [城市信息页](https://github.com/mingliao/nuxt_elm/wiki/%E5%9F%8E%E5%B8%82%E4%BF%A1%E6%81%AF%E9%A1%B5)
-    - [商家列表页](https://github.com/mingliao/nuxt_elm/wiki/%E5%95%86%E5%AE%B6%E5%88%97%E8%A1%A8%E9%A1%B5)
-    - [搜索](https://github.com/mingliao/nuxt_elm/wiki/%E6%90%9C%E7%B4%A2)
+    - [首页home](https://github.com/mingliao/nuxt_elm/wiki/%E9%A6%96%E9%A1%B5)
+    - [城市信息页city/_id](https://github.com/mingliao/nuxt_elm/wiki/%E5%9F%8E%E5%B8%82%E4%BF%A1%E6%81%AF%E9%A1%B5)
+    - [商家列表页msite](https://github.com/mingliao/nuxt_elm/wiki/%E5%95%86%E5%AE%B6%E5%88%97%E8%A1%A8%E9%A1%B5)
+    - [搜索search/geohash](https://github.com/mingliao/nuxt_elm/wiki/%E6%90%9C%E7%B4%A2)
   - 组件
     - [headTop](https://github.com/mingliao/nuxt_elm/wiki/headTop)
     - [shopList](https://github.com/mingliao/nuxt_elm/wiki/shopList)
