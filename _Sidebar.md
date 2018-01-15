@@ -12,3 +12,5 @@
   - 组件
     - [headTop](https://github.com/mingliao/nuxt_elm/wiki/headTop)
     - [shopList](https://github.com/mingliao/nuxt_elm/wiki/shopList)
+  - 其他问题
+    - [杂项](https://github.com/mingliao/nuxt_elm/wiki/%E6%9D%82%E9%A1%B9)
