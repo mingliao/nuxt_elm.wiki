@@ -23,3 +23,18 @@
     }
   }
 ```
+# 排序面板的写法
+复习一下[*transition*](https://cn.vuejs.org/v2/guide/transitions.html)的用法，
+```
+  .showlist-enter-active, .showlist-leave-active {
+    //中间状态。
+    transition: all 10s;
+    transform: translateY(0);
+    /*background: #f00;*/
+  }
+  .showlist-enter, .showlist-leave-to {
+    opacity: 0;
+    transform: translateY(-100%);//最开始和最后的状态
+  }
+```
+状态变化如图![](https://note.youdao.com/yws/public/resource/25a314442a4ca732e2b3d617b1c6d2ca/xmlnote/42229BBBD61A4BA292406ACA9FC721B8/22778)
