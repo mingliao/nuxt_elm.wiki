@@ -26,6 +26,12 @@
 # 排序面板的写法
 复习一下[*transition*](https://cn.vuejs.org/v2/guide/transitions.html)的用法，
 ```
+   <transition name="showlist" v-show="category">
+            <section v-show="sortBy == 'food'" class="category_container sort_detail_type">
+              .....
+            </section>
+          </transition>
+
   .showlist-enter-active, .showlist-leave-active {
     //中间状态。
     transition: all 10s;
@@ -37,6 +43,7 @@
     transform: translateY(-100%);//最开始和最后的状态
   }
 ```
+> *transition*标签一般是为了做显隐某个元素过渡效果，
 状态变化如图![](https://note.youdao.com/yws/public/resource/25a314442a4ca732e2b3d617b1c6d2ca/xmlnote/42229BBBD61A4BA292406ACA9FC721B8/22778)
 第一次制作动图，可能比较大，不给上传。
 [图链接](https://note.youdao.com/yws/public/resource/25a314442a4ca732e2b3d617b1c6d2ca/xmlnote/42229BBBD61A4BA292406ACA9FC721B8/22778)
