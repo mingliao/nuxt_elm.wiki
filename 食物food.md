@@ -70,12 +70,13 @@
     /*background: #f00;*/
   }
 ```
-最终状态，如果有设置最终状态，就使用最终状态，否则，就使用元素自身的css样式状态了。
+最终状态，如果有设置最终状态，就使用最终状态，然后再使用css自身的状态。否则，就使用元素自身的css样式状态了。
 ```
 .showlist-enter-to {
    ....
 }
 ```
+可以参考示例[codepen](https://codepen.io/mingliao/pen/vpqYRM)
 
 当状态开始改变的时候,比如元素显示的时候，或者元素隐藏的时候。就按照这个顺序进行了。
 ![](https://cn.vuejs.org/images/transition.png)
