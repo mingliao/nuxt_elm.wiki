@@ -39,4 +39,4 @@
 ```
 状态变化如图![](https://note.youdao.com/yws/public/resource/25a314442a4ca732e2b3d617b1c6d2ca/xmlnote/42229BBBD61A4BA292406ACA9FC721B8/22778)
 第一次制作动图，可能比较大，不给上传。
-[图链接](https://note.youdao.com/yws/public/resource/25a314442a4ca732e2b3d617b1c6d2ca/xmlnote/42229BBBD61A4BA292406ACA9FC721B8/22778)
+![图链接](https://note.youdao.com/yws/public/resource/25a314442a4ca732e2b3d617b1c6d2ca/xmlnote/42229BBBD61A4BA292406ACA9FC721B8/22778)
